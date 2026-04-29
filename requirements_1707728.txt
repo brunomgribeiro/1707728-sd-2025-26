@@ -6,6 +6,6 @@ pip install web3
 python servidor.py
 
 # 2º Abrir outro terminal e correr o cliente:
-python cliente.py
+python client.py
 
 #_________________________________________________________
