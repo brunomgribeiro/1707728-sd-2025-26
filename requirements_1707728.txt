@@ -1,0 +1,11 @@
+# Bibliotecas necessárias
+pip install web3
+
+# Ordem de execução:
+# 1º Abrir um terminal e correr o servidor:
+python servidor.py
+
+# 2º Abrir outro terminal e correr o cliente:
+python cliente.py
+
+#_________________________________________________________
