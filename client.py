@@ -35,3 +35,4 @@ except ConnectionRefusedError:
 except Exception as erro:
     # Apanha qualquer outro erro inesperado
     print(f"\nERRO DESCONHECIDO: {erro}")
+
